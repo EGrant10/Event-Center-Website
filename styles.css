@@ -1,0 +1,314 @@
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 100px;
+}
+.fab.fa-linkedin {
+  margin-left: 2px;
+  color: #0a66c2;
+  font-size: 1.2em;
+  text-decoration: none;
+}
+
+@import url("https://fonts.googleapis.com/css2?family=Figtree:ital,wght@0,300..900;1,300..900&display=swap");
+* {
+  box-sizing: border-box;
+  padding: 0;
+  margin: 0;
+  font-family: "Figtree", sans-serif;
+  scroll-behavior: smooth;
+}
+
+section {
+  padding: 80px;
+}
+
+p {
+  font-weight: 500;
+  color: #111;
+}
+
+/* nav and intro */
+header {
+  position: fixed;
+  top: 0;
+  width: 100%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1px 50px;
+  background: yellow;
+  box-shadow: 0 5px 20px rgba(0, 0, 0, 0.05);
+}
+
+.logo {
+  color: black;
+  font-weight: bold;
+  text-decoration: none;
+  font-size: 2.5em;
+}
+
+header .navbar {
+  list-style: none;
+  display: flex;
+  gap: 30px;
+}
+
+header .navbar li a {
+  text-decoration: none;
+  color: black;
+  font-weight: 600;
+  font-size: 1.2em;
+  padding: 6px 8px;
+  border-radius: 4px;
+}
+
+.intro {
+  width: 100%;
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: linear-gradient(rgba(0, 0, 0, 0.4), rgba(0, 0, 0, 0.4)),
+    url("Chase Center.jpeg");
+  background-size: cover;
+}
+
+.content {
+  max-width: 900px;
+  text-align: center;
+  background: transparent;
+  justify-content: center;
+}
+
+.intro .content h2 {
+  font-size: 5em;
+  background: transparent;
+  color: white;
+}
+
+.intro .content p {
+  font-size: 2em;
+  background: transparent;
+  color: white;
+}
+/* Contact Form */
+.contactus {
+  padding: 80px;
+  text-align: center;
+  font-size: 25px;
+}
+
+.contact-wrapper {
+  text-align: center;
+  margin: 10 auto;
+}
+
+.contactform {
+  margin-top: 50px;
+}
+
+form {
+  padding: 20px;
+}
+
+.row p {
+  font-size: 20px;
+}
+
+.contactform .inputbox input {
+  width: 50%;
+  padding: 23px;
+}
+
+.boxtext {
+  font-size: 20px;
+}
+
+.boxbtn {
+  font-size: 30px;
+  font-weight: bold;
+  background-color: blue;
+  cursor: pointer;
+}
+
+/* Gallery photos */
+.gallery {
+  padding: 80px;
+}
+
+.gallery h3 {
+  font-size: 25px;
+}
+.gallery-content {
+  display: flex;
+  flex-wrap: wrap; /* boxes wrap to new rows */
+  gap: 20px; /* space between boxes */
+  justify-content: center; /* center boxes horizontally */
+}
+.gallery-content .box {
+  background-color: yellow;
+  padding: 15px;
+  display: flex;
+  align-items: center; /* center horizontally */
+  justify-content: center; /* center vertically */
+  flex-direction: column; /* stack image over text */
+  text-align: center; /* center text */
+}
+.gallery h2 {
+  text-align: center;
+  margin-bottom: 40px;
+  font-size: 36px;
+}
+.imgbx {
+  width: 100%;
+  min-height: 300px;
+}
+
+.imgbx img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+footer {
+  background: yellow;
+  width: 100%;
+  height: 70px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+}
+
+footer p {
+  color: black;
+  font-size: 25px;
+}
+
+/* about page styling */
+.about {
+  justify-content: center;
+  text-align: center;
+  background: linear-gradient(rgba(0, 0, 0, 0.4), rgba(0, 0, 0, 0.4)),
+    url("gallery photos/building-chase-center.avif");
+}
+.about h1 {
+  font-size: 48px;
+  margin-bottom: 30px;
+  color: white;
+}
+.about h2 {
+  font-size: 36px;
+  margin-bottom: 20px;
+  color: white;
+}
+.about p {
+  font-size: 25px;
+  line-height: 1.6;
+  color: white;
+}
+.teams p {
+  color: white;
+  font-size: 30px;
+  font-weight: bold;
+}
+.teams h2 {
+  color: white;
+  font-size: 40px;
+  font-weight: bold;
+  margin-bottom: 20px;
+}
+.warriors {
+  /* insert background image of warriors and valkyhries */
+  height: 400px;
+  width: 100%;
+  background: linear-gradient(rgba(0, 0, 0, 0.4), rgba(0, 0, 0, 0.4)),
+    url("gallery photos/golden-state-banners.jpeg");
+}
+
+.valkyries {
+  margin-top: 0px;
+  height: 400px;
+  width: 100%;
+  background: linear-gradient(rgba(0, 0, 0, 0.4), rgba(0, 0, 0, 0.4)),
+    url("gallery photos/valkyrie-court.jpeg");
+}
+
+/* Events page styling */
+.events {
+  justify-content: center;
+  text-align: center;
+  font-size: 35px;
+}
+.list ul {
+  list-style: none;
+}
+.list button {
+  font-size: 20px;
+  padding: 10px 20px;
+  margin-top: 20px;
+  background-color: purple;
+  color: yellow;
+  border: none;
+  cursor: pointer;
+}
+
+.event-table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 40px;
+  font-size: 22px;
+}
+.event-table th,
+.event-table td {
+  border: 1px solid #ddd;
+  padding: 16px;
+  text-align: center;
+}
+.event-table th {
+  background-color: yellow;
+  font-weight: bold;
+}
+
+.event-table tr:nth-child(even) {
+  background-color: #f9f9f9;
+}
+/* Basic layout */
+#menu-toggle {
+  display: none;
+}
+.menu-icon {
+  display: none;
+  font-size: 1.8rem;
+  cursor: pointer;
+}
+/* Desktop nav */
+.navbar {
+  display: flex;
+  gap: 1.5rem;
+  list-style: none;
+}
+/* Mobile style */
+@media (max-width: 760px) {
+  .menu-icon {
+    display: block;
+  }
+
+  header .navbar {
+    display: none;
+    flex-direction: column;
+    background: yellow;
+    width: 50%;
+    position: absolute;
+    top: 50%;
+    left: 0;
+  }
+
+  #menu-toggle:checked ~ .navbar {
+    display: flex;
+  }
+
+  .navbar li {
+    padding: 1rem 0;
+  }
+}
