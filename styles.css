@@ -47,6 +47,9 @@ header {
   font-size: 2.5em;
 }
 
+.navbar :hover {
+  background-color: #0a66c2;
+}
 header .navbar {
   list-style: none;
   display: flex;
